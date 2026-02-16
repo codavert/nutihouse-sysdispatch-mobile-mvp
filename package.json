@@ -1,0 +1,21 @@
+{
+  "name": "nutihouse-sysdispatch-mobile-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/api",
+    "packages/mobile"
+  ],
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "scripts": {
+    "api:dev": "npm run dev --workspace=packages/api",
+    "mobile:dev": "npm run start --workspace=packages/mobile",
+    "db:generate": "npm run db:generate --workspace=packages/api",
+    "db:migrate": "npm run db:migrate --workspace=packages/api",
+    "db:push": "npm run db:push --workspace=packages/api",
+    "db:seed": "npm run db:seed --workspace=packages/api"
+  }
+}
